@@ -5,7 +5,6 @@ def game() :
     print('You have 7 tries')
     correct_number = random.randint(lower,higher)
     count = 0
-    print(correct_number)
     for tries in range(7):
         count+=1
         guess = int(input('Enter your guess: '))
